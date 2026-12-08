@@ -14,10 +14,10 @@
 
 Applied AI and full-stack engineer with 5+ years shipping production systems in **banking, payments and healthcare**.
 
-- 🏦 **Staff Software Engineer @ Datamétrica** — leading the architecture of a real-time LLM assistant for **Banco do Brasil's** contact center. Source-cited answers during live calls, hybrid RAG inside PostgreSQL (pgvector), event-driven pipelines, a team of 13 engineers. **Average handle time down 8%.**
-- 🎙️ **Founder @[Vobbi](https://vobbi.com.br)** — built solo: an AI voice agent platform that answers phone calls, calls company APIs mid-call and hands off to a human when needed.
-- 🤖 **Chief AI Officer @[RetailVolts](https://retailvolts.com/)** — LLM and n8n pipelines so companies get cited by answer engines like ChatGPT and Perplexity.
-- 💳 **Previously @ Amigo Tech** (Junior → Team Leader, 2021–2025) — core engineer on Amigo Pay: PIX, card terminals, reconciliation and RBAC. **BRL 7.5M processed in year one**, 200+ clinics.
+- 🏦 **Staff Software Engineer at [Datamétrica](https://datametrica.com.br/)** — leading the architecture of a real-time LLM assistant for **Banco do Brasil's** contact center. Source-cited answers during live calls, hybrid RAG inside PostgreSQL (pgvector), event-driven pipelines, a team of 13 engineers. **Average handle time down 8%.**
+- 🎙️ **Founder of [Vobbi](https://vobbi.com.br)** — built solo: an AI voice agent platform that answers phone calls, calls company APIs mid-call and hands off to a human when needed.
+- 🤖 **Chief AI Officer at [RetailVolts](https://retailvolts.com/)** — LLM and n8n pipelines so companies get cited by answer engines like ChatGPT and Perplexity.
+- 💳 **Software Enginner [Amigo Tech](https://www.amigotech.com.br/)** (Junior → Team Leader, 2021–2025) — core engineer on Amigo Pay: PIX, card terminals, reconciliation and RBAC. **BRL 7.5M processed in year one**, 200+ clinics.
 
 ---
 
