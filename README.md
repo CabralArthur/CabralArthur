@@ -2,12 +2,6 @@
 <p align="center"><b>Applied AI &amp; Full-Stack Engineer</b></p>
 
 <p align="center">
-  <a href="https://arthurcabral.com.br">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=640&lines=I+put+AI+into+production+where+mistakes+are+expensive;LLMs%2C+RAG+%26+voice+agents+in+production;Banking+%C2%B7+Payments+%C2%B7+Healthcare;TypeScript+%C2%B7+Node.js+%C2%B7+PostgreSQL+%C2%B7+AWS" alt="Typing intro" />
-  </a>
-</p>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/cabralarthur/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://arthurcabral.com.br"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:arthurcabral.dev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
