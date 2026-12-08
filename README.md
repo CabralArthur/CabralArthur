@@ -1,7 +1,5 @@
-<!-- Header -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=200&section=header&text=Arthur%20Cabral&fontSize=46&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Applied%20AI%20%26%20Full-Stack%20Engineer&descSize=18&descAlignY=56" alt="Arthur Cabral" width="100%" />
-</p>
+<h1 align="center">Hi, I'm Arthur Cabral 👋</h1>
+<p align="center"><b>Applied AI &amp; Full-Stack Engineer</b></p>
 
 <p align="center">
   <a href="https://arthurcabral.com.br">
@@ -81,13 +79,4 @@ Applied AI and full-stack engineer with 5+ years shipping production systems in 
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=cabralarthur&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=cabralarthur&theme=tokyo-night&hide_border=true&area=true&bg_color=0D1117" alt="Contribution graph" width="100%" />
-</p>
-
-<!-- Footer -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=110&section=footer" alt="" width="100%" />
 </p>
