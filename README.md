@@ -27,7 +27,7 @@ I designed the hybrid search inside PostgreSQL with pgvector instead of adding a
 ### Independent work
 
 - **[Vobbi](https://vobbi.com.br):** AI phone agents that answer calls, query company systems and hand off to a person. I built the whole product alone, including database-level tenant isolation and telephony over Twilio or SIP.
-- **[RetailVolts](https://www.retailvolts.com/):** co-founder and engineer. I build the LLM and n8n pipelines that structure company content so AI search tools can cite it.
+- **[RetailVolts](https://www.retailvolts.com/):** co-founder and engineer. It started with sentiment analysis of social media posts about stocks (my undergraduate thesis) and now builds LLM and n8n pipelines that structure company content so ChatGPT and Perplexity can cite it.
 
 Most of this code is private. I'm glad to walk through the design decisions on a call.
 
