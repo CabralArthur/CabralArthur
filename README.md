@@ -14,7 +14,7 @@ Clinics ran their payments through manual processes. I was a core engineer on th
 
 Payment status had to stay correct across several financial providers. I planned, built and launched the in-clinic payment terminal, and worked on provider integrations, webhooks and polling, reconciliation, and role-based access and one-time passwords on sensitive operations.
 
-**R$ 7.5M processed in the platform's first year, and over R$ 23M (about US$ 4M) through the terminal to date**, inside a product used by 200+ clinics.
+**R$ 7.5M in total payment volume in the platform's first year, and over R$ 23M (about US$ 4M) through the terminal to date**, inside a product used by 200+ clinics. The platform also helped close a strategic contract that increased monthly revenue by 30%.
 
 ### Datamétrica: real-time assistant for Banco do Brasil's contact center
 
@@ -28,7 +28,6 @@ I designed the hybrid search inside PostgreSQL with pgvector instead of adding a
 
 - **[Vobbi](https://vobbi.com.br):** AI phone agents that answer calls, query company systems and hand off to a person. I built the whole product alone, including database-level tenant isolation and telephony over Twilio or SIP.
 - **[RetailVolts](https://www.retailvolts.com/):** co-founder and engineer. I build the LLM and n8n pipelines that structure company content so AI search tools can cite it.
-- **[Gatewatch](https://www.gatewatch.ai/):** sentiment analysis of social media posts about stocks. It is also my undergraduate thesis.
 
 Most of this code is private. I'm glad to walk through the design decisions on a call.
 
