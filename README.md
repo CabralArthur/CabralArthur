@@ -14,7 +14,7 @@ Clinics ran their payments through manual processes. I was a core engineer on th
 
 Payment status had to stay correct across several financial providers. I planned, built and launched the in-clinic payment terminal, and worked on provider integrations, webhooks and polling, reconciliation, and role-based access and one-time passwords on sensitive operations.
 
-**R$ 7.5M in total payment volume in the platform's first year, and over R$ 23M (about US$ 4M) through the terminal to date**, inside a product used by 200+ clinics. The platform also helped close a strategic contract that increased monthly revenue by 30%.
+**R$ 7.5M in total payment volume in the platform's first year, and over R$ 23M (about US$ 4M) through the terminal to date**, inside a product used by 200+ clinics. The platform also helped close a strategic contract that increased the company's monthly revenue by 30%.
 
 ### Datamétrica: real-time assistant for Banco do Brasil's contact center
 
