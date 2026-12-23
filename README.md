@@ -1,76 +1,41 @@
-<h1 align="center">Hi, I'm Arthur Cabral 👋</h1>
-<p align="center"><b>Applied AI &amp; Full-Stack Engineer</b></p>
+# Arthur Cabral
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/cabralarthur/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://arthurcabral.com.br"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:arthurcabral.dev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Recife%2C%20BR-UTC--3-334155?style=for-the-badge" alt="Recife, Brazil (UTC-3)" />
-</p>
+**Senior Full-Stack Software Engineer** · Recife, Brazil (UTC-3)
 
----
+I build and run production web systems for payments, healthcare and banking. In 5+ years I've gone from junior engineer to technical lead, working mainly with TypeScript, React, Node.js and PostgreSQL.
 
-### 👋 About me
+[Portfolio](https://arthurcabral.com.br) · [Resume](https://arthurcabral.com.br/cv/arthur-cabral-cv.pdf) · [LinkedIn](https://www.linkedin.com/in/cabralarthur/) · [Email](mailto:arthurcabral.dev@gmail.com)
 
-Applied AI and full-stack engineer with 5+ years shipping production systems in **banking, payments and healthcare**.
+## Selected engineering work
 
-- 🏦 **Staff Software Engineer at [Datamétrica](https://datametrica.com.br/)** — leading the architecture of a real-time LLM assistant for **Banco do Brasil's** contact center. Source-cited answers during live calls, hybrid RAG inside PostgreSQL (pgvector), event-driven pipelines, a team of 13 engineers. **Average handle time down 8%.**
-- 🎙️ **Founder of [Vobbi](https://vobbi.com.br)** — built solo: an AI voice agent platform that answers phone calls, calls company APIs mid-call and hands off to a human when needed.
-- 🤖 **Chief AI Officer at [RetailVolts](https://retailvolts.com/)** — LLM and n8n pipelines so companies get cited by answer engines like ChatGPT and Perplexity.
-- 💳 **Software Enginner at [Amigo Tech](https://www.amigotech.com.br/)** (Junior → Team Leader, 2021–2025) — core engineer on Amigo Pay: PIX, card terminals, reconciliation and RBAC. **BRL 7.5M processed in year one**, 200+ clinics.
+### Amigo Pay: payments for medical clinics
 
----
+Clinics ran their payments through manual processes. I was a core engineer on the platform that moved them into the clinic's own software: PIX, bank slips and card terminals, with each payment tied to a patient and an appointment.
 
-### 🚀 Featured work
+Payment status had to stay correct across several financial providers. My work covered the provider integrations, webhooks and polling, reconciliation, and role-based access and one-time passwords on sensitive operations.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🏦 Bank contact-center AI assistant</h4>
-      Real-time LLM assistant for agents on live calls.<br/>
-      <b>Hybrid RAG · pgvector · event-driven · 8% lower AHT</b><br/><br/>
-      <a href="https://arthurcabral.com.br">Read the case study →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🎙️ Vobbi</h4>
-      AI voice agents for inbound calls: multi-agent routing, tool calling, per-call quality score, tenant isolation, Twilio/SIP.<br/><br/>
-      <a href="https://vobbi.com.br">vobbi.com.br →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>💳 Amigo Pay</h4>
-      Integrated payments platform for clinics: PIX, cards, transfers, statements and reconciliation.<br/>
-      <b>8 modules · 150+ tasks · BRL 7.5M in year one</b>
-    </td>
-    <td width="50%" valign="top">
-      <h4>📈 Gatewatch</h4>
-      NLP sentiment analysis of social media on individual stocks, generating market signals. My undergraduate thesis.
-    </td>
-  </tr>
-</table>
+**R$ 7.5M (about US$ 1.3M) processed in the first year**, inside a product used by 200+ clinics.
 
----
+### Datamétrica: real-time assistant for a bank's contact center
 
-### 🛠️ Stack
+Contact-center agents need a reliable answer while the customer is still on the line. I lead the architecture of the assistant that gives them one, with its source.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,nodejs,nestjs,react,nextjs,tailwind&perline=8" alt="Languages and frameworks" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,supabase,aws,docker,githubactions,git&perline=8" alt="Data, cloud and tooling" />
-</p>
+I designed the hybrid search inside PostgreSQL with pgvector instead of adding a separate vector database, which lowered infrastructure cost and kept the system on a single stack. An event-driven pipeline generates answers during the call.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/LLMs-OpenAI%20%C2%B7%20Claude-111827?style=flat-square" alt="LLMs" />
-  <img src="https://img.shields.io/badge/RAG-pgvector%20hybrid%20search-336791?style=flat-square" alt="RAG" />
-  <img src="https://img.shields.io/badge/Voice%20agents-Twilio%20%C2%B7%20SIP-F22F46?style=flat-square" alt="Voice agents" />
-  <img src="https://img.shields.io/badge/Automation-n8n-EA4B71?style=flat-square" alt="n8n" />
-</p>
+**Average handle time is down 8%.**
 
----
+### Independent work
 
-### 📊 GitHub activity
+- **[Vobbi](https://vobbi.com.br):** AI phone agents that answer calls, query company systems and hand off to a person. I built the whole product alone, including database-level tenant isolation and telephony over Twilio or SIP.
+- **[RetailVolts](https://www.retailvolts.com/):** co-founder and engineer. I build the LLM and n8n pipelines that structure company content so AI search tools can cite it.
+- **[Gatewatch](https://www.gatewatch.ai/):** sentiment analysis of social media posts about stocks. It is also my undergraduate thesis.
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=cabralarthur&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak" />
-</p>
+Most of this code is private. I'm glad to walk through the design decisions on a call.
+
+## Tools I use most
+
+**Product:** TypeScript, React, Next.js, Node.js, NestJS, Python, FastAPI<br>
+**Data and infrastructure:** PostgreSQL, Redis, MongoDB, AWS, Docker, GitHub Actions<br>
+**AI features:** RAG, pgvector, OpenAI and Claude APIs
+
+I'm open to full-time remote roles and work in English every day.
