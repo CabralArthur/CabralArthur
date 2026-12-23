@@ -12,13 +12,13 @@ I build and run production web systems for payments, healthcare and banking. In 
 
 Clinics ran their payments through manual processes. I was a core engineer on the platform that moved them into the clinic's own software: PIX, bank slips and card terminals, with each payment tied to a patient and an appointment.
 
-Payment status had to stay correct across several financial providers. My work covered the provider integrations, webhooks and polling, reconciliation, and role-based access and one-time passwords on sensitive operations.
+Payment status had to stay correct across several financial providers. I planned, built and launched the in-clinic payment terminal, and worked on provider integrations, webhooks and polling, reconciliation, and role-based access and one-time passwords on sensitive operations.
 
-**R$ 7.5M (about US$ 1.3M) processed in the first year**, inside a product used by 200+ clinics.
+**R$ 7.5M processed in the platform's first year, and over R$ 23M (about US$ 4M) through the terminal to date**, inside a product used by 200+ clinics.
 
-### Datamétrica: real-time assistant for a bank's contact center
+### Datamétrica: real-time assistant for Banco do Brasil's contact center
 
-Contact-center agents need a reliable answer while the customer is still on the line. I lead the architecture of the assistant that gives them one, with its source.
+Contact-center agents need a reliable answer while the customer is still on the line. I lead the architecture of the assistant that gives them one, with its source, and I'm the technical lead for a team of 13 engineers.
 
 I designed the hybrid search inside PostgreSQL with pgvector instead of adding a separate vector database, which lowered infrastructure cost and kept the system on a single stack. An event-driven pipeline generates answers during the call.
 
